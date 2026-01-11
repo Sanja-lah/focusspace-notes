@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #ffffff;
+  color: #111111;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  padding: 32px 16px;
+}
+
+.container {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.title {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  opacity: 0.75;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 16px;
+  justify-items: start;
+}
+
+.input,
+.textarea,
+.search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.search {
+  margin-bottom: 16px;
+}
+
+.notes {
+  display: grid;
+  gap: 12px;
+}
+
+.note {
+  border: 1px solid #e2e2e2;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.noteTitle {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.noteText {
+  margin: 0 0 12px;
+  opacity: 0.85;
+  white-space: pre-wrap;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d0d0d0;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.btn.primary {
+  font-weight: 600;
+  width: fit-content;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.btn.danger {
+  border-color: #ffb3b3;
+}
+
+.empty {
+  opacity: 0.75;
+}
+
+.error {
+  margin: 0;
+  opacity: 0.85;
+}
